@@ -1,0 +1,11 @@
+# Gains and settings for the tracking controller. Edit, rebuild (or pass params_file:=...), relaunch.
+pan_tilt_controller:
+  ros__parameters:
+    target_topic: /aircraft/measured   # tracking.launch.py sets this from method:=
+    control_rate: 50.0                 # Hz
+    max_velocity: 1.0                  # rad/s, joint limit in the URDF
+    use_feedforward: true              # add the target's own angular rate to the command
+    ff_tau: 1.0                        # s, smoothing of that rate
+    stale_timeout: 0.5                 # s without targets: hold the last one, no feed-forward
+    pan:  {kp: 3.0, ki: 0.2, kd: 0.0, i_limit: 0.3, i_zone: 0.09, d_tau: 0.1}
+    tilt: {kp: 3.0, ki: 0.2, kd: 0.0, i_limit: 0.3, i_zone: 0.09, d_tau: 0.1}

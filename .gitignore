@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+Robotics/ros2_ws/build/
+Robotics/ros2_ws/install/
+Robotics/ros2_ws/log/
+Robotics/flights/trajectories/train/
+Robotics/flights/trajectories/test/
+Robotics/flights/trajectories/plots/
